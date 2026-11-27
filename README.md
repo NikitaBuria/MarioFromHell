@@ -1,6 +1,6 @@
 # Mario From Hell
 
-A small 2D side-scrolling platformer written from scratch in Java Swing, with no game engine: the game loop, tile map, camera, physics and collision are all hand-written.
+A small 2D side-scrolling platformer running on its own game engine, built from scratch in Java Swing (game loop, tile map, camera, physics and collision; no libraries). See History for what I wrote and what was added later with AI assistance.
 
 ![Mario From Hell](docs/screenshot.png)
 
