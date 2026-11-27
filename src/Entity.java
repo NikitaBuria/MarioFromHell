@@ -1,15 +1,12 @@
+// Anything that moves through the world: a position, a size and a velocity, all in pixels.
+public abstract class Entity {
 
-import java.awt.*;
-import java.awt.image.BufferedImage;
+    public int x;
+    public int y;
+    public int width;
+    public int height;
 
-public class Entity {
-    public int worldX,worldY;
-    public int speed;
-    public BufferedImage right1,right2,left1,left2,up1,up2;
-    public String direction;
-    public int spriteCounter=0;
-    public int spriteNum=1;
-    public Rectangle solidArea;
-    public  boolean collision=false;
-
+    public double velocityX;
+    public double velocityY;
+    public boolean onGround;
 }

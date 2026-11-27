@@ -1,25 +1,18 @@
-import javax.swing.*;
+import javax.swing.JFrame;
 
-public class Main extends JFrame{
+public class Main {
 
     public static void main(String[] args) {
-        new Main();
-    }
-
-    public Main()
-    {
-
-        JFrame window =new JFrame();
+        JFrame window = new JFrame("Mario From Hell");
         window.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         window.setResizable(false);
-        window.setTitle("Mario From Hell");
-        GameScene gameScene=new GameScene();
+
+        GameScene gameScene = new GameScene();
         window.add(gameScene);
         window.pack();
         window.setLocationRelativeTo(null);
         window.setVisible(true);
 
-
+        gameScene.startGameLoop();
     }
-
 }
